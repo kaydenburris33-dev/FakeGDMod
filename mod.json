@@ -1,12 +1,10 @@
 {
-	"geode": "5.5.3",
+	"geode": "6.0.0",
 	"gd": {
-		"win": "2.2081",
-		"android": "2.2081",
-		"mac": "2.2081",
-		"ios": "2.2081"
+		"win": "2.2091",
+		"android": "2.2091"
 	},
-	"id": "bitz.fakegdmod",
+	"id": "kaydenburris33.fakegdmod",
 	"tags": [
 		"joke",
 		"content"
@@ -22,18 +20,17 @@
 		}
 	},
 	"links": {
-		"source": "https://github.com/iArtie/FakeGDMod",
-		"community": "https://discord.gg/gXg8w4xJDA"
+		"source": "https://github.com/kaydenburris33-dev/FakeGDMod"
 	},
 	"issues": {
-		"info": "Post your issues on the <cp>Issue tracking repository</c>.",
-		"url": "https://github.com/iArtie/FakeGDMod/issues/new/choose"
+		"info": "Post your issues on the issue tracker.",
+		"url": "https://github.com/kaydenburris33-dev/FakeGDMod/issues"
 	},
 	"dependencies": {
-		"geode.node-ids": ">=v1.20.0"
+		"geode.node-ids": ">=v1.23.3"
 	},
 	"name": "FakeGDMod",
-	"version": "v1.0.3",
-	"developer": "BitZ",
+	"version": "v1.1.0",
+	"developer": "kaydenburris33",
 	"description": "A cool mod that make you a fake moderator"
 }
