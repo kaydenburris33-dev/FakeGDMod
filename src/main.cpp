@@ -23,10 +23,10 @@ public:
                 auto Check = static_cast<UploadActionPopup*>(pObj);
 
                 if (Mod::get()->getSettingValue<int64_t>("modType") == 1) {
-                    Check->showSuccessMessage("Success! Moderator access granted.");
+                    Check->showSuccessMessage("Success! Rating Advisor access granted.");
                 }
                 if (Mod::get()->getSettingValue<int64_t>("modType") == 2) {
-                    Check->showSuccessMessage("Success! Elder Moderator \n access granted.");
+                    Check->showSuccessMessage("Success! Moderator access granted.");
                 }
             }
         }
