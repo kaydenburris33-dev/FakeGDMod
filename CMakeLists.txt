@@ -8,7 +8,7 @@ else()
 endif()
 set(CMAKE_CXX_VISIBILITY_PRESET hidden)
 
-project(FakeGDMod VERSION 1.1.3)
+project(FakeGDMod VERSION 1.1.4)
 
 add_library(${PROJECT_NAME} SHARED
     src/main.cpp
