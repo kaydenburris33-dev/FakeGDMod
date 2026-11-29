@@ -30,7 +30,7 @@
 		"geode.node-ids": ">=v1.23.3"
 	},
 	"name": "FakeGDMod",
-	"version": "v1.1.1",
+	"version": "v1.1.2",
 	"developer": "kaydenburris33",
 	"description": "A cool mod that make you a fake moderator"
 }
