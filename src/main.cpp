@@ -22,11 +22,12 @@ public:
             if (instanceof<UploadActionPopup>(pObj)) {
                 auto Check = static_cast<UploadActionPopup*>(pObj);
 
+                bool oldNames = Mod::get()->getSettingValue<bool>("oldNames");
                 if (Mod::get()->getSettingValue<int64_t>("modType") == 1) {
-                    Check->showSuccessMessage("Success! Rating Advisor access granted.");
+                    Check->showSuccessMessage(oldNames ? "Success! Moderator access granted." : "Success! Rating Advisor access granted.");
                 }
                 if (Mod::get()->getSettingValue<int64_t>("modType") == 2) {
-                    Check->showSuccessMessage("Success! Moderator access granted.");
+                    Check->showSuccessMessage(oldNames ? "Success! Elder Moderator access granted." : "Success! Moderator access granted.");
                 }
             }
         }
