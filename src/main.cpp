@@ -4,6 +4,7 @@ using namespace geode::prelude;
 #include <Geode/modify/SupportLayer.hpp>
 #include <Geode/modify/ProfilePage.hpp>
 #include <Geode/modify/RateStarsLayer.hpp>
+#include <Geode/modify/RateStarsModLayer.hpp>
 #include <Geode/modify/RateDemonLayer.hpp>
 #include <Geode/modify/LevelInfoLayer.hpp>
 
@@ -87,6 +88,22 @@ class $modify(RateStarsLayer) {
         // and the real server request ran instead, showing
         // "Failed. Please try again later." Always fake the rating instead,
         // the same way RateDemonLayer already does.
+        auto popup = UploadActionPopup::create(nullptr, "Sending rating...");
+        popup->show();
+        popup->runAction(CCSequence::create(
+            CCDelayTime::create(1),
+            CCCallFunc::create(this, callfunc_selector(modCheck::DelayRate)),
+            nullptr
+        ));
+    }
+};
+
+// GD 2.209 added RateStarsModLayer for the "Advisor: Suggest Stars"
+/// moderator popup. It did not exist in 2.2081, so the original mod never
+// hooked it — Submit sent a real request to RobTop's server, which failed
+// with "Failed. Please try again later." Hook it the same way as the others.
+class $modify(RateStarsModLayer) {
+    void onRate(CCObject* sender) {
         auto popup = UploadActionPopup::create(nullptr, "Sending rating...");
         popup->show();
         popup->runAction(CCSequence::create(
