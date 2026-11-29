@@ -1,5 +1,8 @@
 # Changelog
 
+## v1.1.4
+- **New setting: Use Original Role Names** — turn it on in the mod settings to go back to the original 2.2081 names in the Support popups: 1 = Moderator, 2 = Elder Moderator. Off by default, which keeps the new 2.2091 names (1 = Rating Advisor, 2 = Moderator). Leaderboard Moderator is the same either way.
+
 ## v1.1.3
 - **Renamed moderator roles for GD 2.2091** — "Moderator" is now "Rating Advisor", "Elder Moderator" is now "Moderator", and "Leaderboard Moderator" is unchanged. Updated the Support success popups, the Moderator Type setting description, and the about page to use the new names.
 
