@@ -82,20 +82,18 @@ class $modify(ProfilePage) {
 
 class $modify(RateStarsLayer) {
     void onRate(CCObject* sender) {
-        auto layer = static_cast<CCLayer*>(this->getChildren()->objectAtIndex(0));
-
-        if (layer->getChildrenCount() == 3) {
-            auto popup = UploadActionPopup::create(nullptr, "Sending rating...");
-            popup->show();
-            popup->runAction(CCSequence::create(
-                CCDelayTime::create(1),
-                CCCallFunc::create(this, callfunc_selector(modCheck::DelayRate)),
-                nullptr
-            ));
-        }
-        else {
-            RateStarsLayer::onRate(sender);
-        }
+        // In GD 2.2091 the Suggest Stars popup has a different child layout
+        // than in 2.2081, so the old getChildrenCount() == 3 check failed
+        // and the real server request ran instead, showing
+        // "Failed. Please try again later." Always fake the rating instead,
+        // the same way RateDemonLayer already does.
+        auto popup = UploadActionPopup::create(nullptr, "Sending rating...");
+        popup->show();
+        popup->runAction(CCSequence::create(
+            CCDelayTime::create(1),
+            CCCallFunc::create(this, callfunc_selector(modCheck::DelayRate)),
+            nullptr
+        ));
     }
 };
 
