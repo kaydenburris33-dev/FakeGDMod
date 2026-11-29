@@ -12,7 +12,7 @@
 	"settings": {
 		"modType": {
 			"name": "Moderator Type",
-			"description": "you can choose 1 = Moderator, 2 = Elder Moderator, 3 = Leaderboard Moderator",
+			"description": "you can choose 1 = Rating Advisor, 2 = Moderator, 3 = Leaderboard Moderator",
 			"type": "int",
 			"default": 1,
 			"min": 1,
@@ -30,7 +30,7 @@
 		"geode.node-ids": ">=v1.23.3"
 	},
 	"name": "FakeGDMod",
-	"version": "v1.1.2",
+	"version": "v1.1.3",
 	"developer": "kaydenburris33",
 	"description": "A cool mod that make you a fake moderator"
 }
