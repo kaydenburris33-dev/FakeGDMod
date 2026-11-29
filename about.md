@@ -24,3 +24,4 @@ This really doesn't do anything more than have the badge within the game, since 
 ## Thanks to
 
 - [Xanii](https://x.com/_Xanii_) for the idea and some tips
+- Original mod by [BitZ / iArtie](https://github.com/iArtie/FakeGDMod) — ported to Geometry Dash 2.2091 / Geode v6 by kaydenburris33
