@@ -1,5 +1,8 @@
 # Changelog
 
+## v1.1.2
+- **Fix Suggest Stars on GD 2.2091** — GD 2.209 added a separate RateStarsModLayer for the Advisor: Suggest Stars moderator popup. It did not exist in 2.2081, so the original mod never hooked it and Submit sent a real request that failed. It is now hooked, so suggesting stars shows the fake "Rating submitted!" message like the other ratings.
+
 ## v1.1.1
 - **Fix fake star rating on GD 2.2091** — RateStarsLayer no longer checks the popup's child count before faking a rating. In 2.2091 the Suggest Stars popup has a different layout than in 2.2081, so the old check fell through to the real server request, which failed. Rating a level now always shows the fake "Rating submitted!" message, like the demon rating already did.
 
