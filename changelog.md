@@ -1,5 +1,8 @@
 # Changelog
 
+## v1.1.3
+- **Renamed moderator roles for GD 2.2091** — "Moderator" is now "Rating Advisor", "Elder Moderator" is now "Moderator", and "Leaderboard Moderator" is unchanged. Updated the Support success popups, the Moderator Type setting description, and the about page to use the new names.
+
 ## v1.1.2
 - **Fix Suggest Stars on GD 2.2091** — GD 2.209 added a separate RateStarsModLayer for the Advisor: Suggest Stars moderator popup. It did not exist in 2.2081, so the original mod never hooked it and Submit sent a real request that failed. It is now hooked, so suggesting stars shows the fake "Rating submitted!" message like the other ratings.
 
